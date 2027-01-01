@@ -1,0 +1,21 @@
+﻿{
+  "name": "Katalog Galeri Qyu",
+  "short_name": "Galeri Qyu",
+  "description": "Katalog produk snack online Galeri Qyu",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffbeb",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1k6tkZ4BnYvdZiH6tHrE1OxD9QtDQvINz",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1k6tkZ4BnYvdZiH6tHrE1OxD9QtDQvINz",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
